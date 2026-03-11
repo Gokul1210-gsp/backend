@@ -1,0 +1,5 @@
+{
+  "name": "Drone Solar Panel Analyzer",
+  "description": "AI-powered solar panel defect detection and efficiency assessment backend.",
+  "requestFramePermissions": []
+}
